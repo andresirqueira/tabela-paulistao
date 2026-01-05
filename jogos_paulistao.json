@@ -1,0 +1,402 @@
+{
+  "1": [
+    [
+      "São Bernardo",
+      "Capivariano",
+      "10/01/2026",
+      "15:00"
+    ],
+    [
+      "Santos",
+      "Novorizontino",
+      "10/01/2026",
+      "16:00"
+    ],
+    [
+      "Guarani",
+      "Primavera",
+      "10/01/2026",
+      "18:30"
+    ],
+    [
+      "Portuguesa",
+      "Palmeiras",
+      "10/01/2026",
+      "20:30"
+    ],
+    [
+      "Corinthians",
+      "Ponte Preta",
+      "11/01/2026",
+      "16:00"
+    ],
+    [
+      "Velo Clube",
+      "Botafogo SP",
+      "11/01/2026",
+      "17:00"
+    ],
+    [
+      "Noroeste",
+      "Bragantino",
+      "11/01/2026",
+      "18:15"
+    ],
+    [
+      "Mirassol",
+      "São Paulo",
+      "11/01/2026",
+      "20:30"
+    ]
+  ],
+  "2": [
+    [
+      "Novorizontino",
+      "Guarani",
+      "13/01/2026",
+      "19:00"
+    ],
+    [
+      "Capivariano",
+      "Portuguesa",
+      "13/01/2026",
+      "21:30"
+    ],
+    [
+      "Primavera",
+      "Mirassol",
+      "14/01/2026",
+      "19:00"
+    ],
+    [
+      "Palmeiras",
+      "Santos",
+      "14/01/2026",
+      "19:30"
+    ],
+    [
+      "Ponte Preta",
+      "Velo Clube",
+      "14/01/2026",
+      "21:00"
+    ],
+    [
+      "Botafogo SP",
+      "Noroeste",
+      "15/01/2026",
+      "19:00"
+    ],
+    [
+      "Bragantino",
+      "Corinthians",
+      "15/01/2026",
+      "19:30"
+    ],
+    [
+      "São Paulo",
+      "São Bernardo",
+      "15/01/2026",
+      "21:45"
+    ]
+  ],
+  "3": [
+    [
+      "Primavera",
+      "Novorizontino",
+      "17/01/2026",
+      "16:00"
+    ],
+    [
+      "Portuguesa",
+      "Velo Clube",
+      "17/01/2026",
+      "17:00"
+    ],
+    [
+      "Capivariano",
+      "Ponte Preta",
+      "17/01/2026",
+      "18:30"
+    ],
+    [
+      "Palmeiras",
+      "Mirassol",
+      "17/01/2026",
+      "20:30"
+    ],
+    [
+      "Corinthians",
+      "São Paulo",
+      "18/01/2026",
+      "16:00"
+    ],
+    [
+      "São Bernardo",
+      "Noroeste",
+      "18/01/2026",
+      "17:00"
+    ],
+    [
+      "Bragantino",
+      "Botafogo SP",
+      "18/01/2026",
+      "18:15"
+    ],
+    [
+      "Guarani",
+      "Santos",
+      "18/01/2026",
+      "20:30"
+    ]
+  ],
+  "4": [
+    [
+      "Novorizontino",
+      "Palmeiras",
+      "20/01/2026",
+      "20:00"
+    ],
+    [
+      "Noroeste",
+      "Capivariano",
+      "21/01/2026",
+      "19:00"
+    ],
+    [
+      "São Paulo",
+      "Portuguesa",
+      "21/01/2026",
+      "19:30"
+    ],
+    [
+      "Mirassol",
+      "Bragantino",
+      "21/01/2026",
+      "20:00"
+    ],
+    [
+      "Ponte Preta",
+      "São Bernardo",
+      "21/01/2026",
+      "21:30"
+    ],
+    [
+      "Santos",
+      "Corinthians",
+      "22/01/2026",
+      "19:30"
+    ],
+    [
+      "Botafogo SP",
+      "Primavera",
+      "22/01/2026",
+      "20:00"
+    ],
+    [
+      "Velo Clube",
+      "Guarani",
+      "22/01/2026",
+      "21:30"
+    ]
+  ],
+  "5": [
+    [
+      "São Bernardo",
+      "Mirassol",
+      "24/01/2026",
+      "16:00"
+    ],
+    [
+      "Ponte Preta",
+      "Noroeste",
+      "24/01/2026",
+      "17:00"
+    ],
+    [
+      "Palmeiras",
+      "São Paulo",
+      "24/01/2026",
+      "18:30"
+    ],
+    [
+      "Santos",
+      "Bragantino",
+      "25/01/2026",
+      "16:00"
+    ],
+    [
+      "Capivariano",
+      "Primavera",
+      "25/01/2026",
+      "17:00"
+    ],
+    [
+      "Novorizontino",
+      "Botafogo SP",
+      "25/01/2026",
+      "18:30"
+    ],
+    [
+      "Velo Clube",
+      "Corinthians",
+      "25/01/2026",
+      "20:30"
+    ],
+    [
+      "Portuguesa",
+      "Guarani",
+      "26/01/2026",
+      "20:00"
+    ]
+  ],
+  "6": [
+    [
+      "Guarani",
+      "Ponte Preta",
+      "31/01/2026",
+      "A confirmar"
+    ],
+    [
+      "São Paulo",
+      "Santos",
+      "31/01/2026",
+      "20:30"
+    ],
+    [
+      "Primavera",
+      "Portuguesa",
+      "31/01/2026",
+      "A confirmar"
+    ],
+    [
+      "Bragantino",
+      "São Bernardo",
+      "01/02/2026",
+      "16:00"
+    ],
+    [
+      "Noroeste",
+      "Velo Clube",
+      "01/02/2026",
+      "16:00"
+    ],
+    [
+      "Corinthians",
+      "Capivariano",
+      "01/02/2026",
+      "16:00"
+    ],
+    [
+      "Mirassol",
+      "Novorizontino",
+      "01/02/2026",
+      "18:30"
+    ],
+    [
+      "Botafogo SP",
+      "Palmeiras",
+      "01/02/2026",
+      "20:30"
+    ]
+  ],
+  "7": [
+    [
+      "Portuguesa",
+      "Ponte Preta",
+      "07/02/2026",
+      "16:00"
+    ],
+    [
+      "Novorizontino",
+      "São Bernardo",
+      "07/02/2026",
+      "18:30"
+    ],
+    [
+      "Guarani",
+      "Botafogo SP",
+      "07/02/2026",
+      "18:30"
+    ],
+    [
+      "São Paulo",
+      "Primavera",
+      "07/02/2026",
+      "20:30"
+    ],
+    [
+      "Noroeste",
+      "Santos",
+      "08/02/2026",
+      "16:00"
+    ],
+    [
+      "Capivariano",
+      "Mirassol",
+      "08/02/2026",
+      "18:30"
+    ],
+    [
+      "Velo Clube",
+      "Bragantino",
+      "08/02/2026",
+      "18:30"
+    ],
+    [
+      "Corinthians",
+      "Palmeiras",
+      "08/02/2026",
+      "20:30"
+    ]
+  ],
+  "8": [
+    [
+      "Bragantino",
+      "Novorizontino",
+      "15/02/2026",
+      "20:30"
+    ],
+    [
+      "Mirassol",
+      "Portuguesa",
+      "15/02/2026",
+      "20:30"
+    ],
+    [
+      "Santos",
+      "Velo Clube",
+      "15/02/2026",
+      "20:30"
+    ],
+    [
+      "Ponte Preta",
+      "São Paulo",
+      "15/02/2026",
+      "20:30"
+    ],
+    [
+      "Botafogo SP",
+      "Capivariano",
+      "15/02/2026",
+      "20:30"
+    ],
+    [
+      "São Bernardo",
+      "Corinthians",
+      "15/02/2026",
+      "20:30"
+    ],
+    [
+      "Primavera",
+      "Noroeste",
+      "15/02/2026",
+      "20:30"
+    ],
+    [
+      "Palmeiras",
+      "Guarani",
+      "15/02/2026",
+      "20:30"
+    ]
+  ]
+}
