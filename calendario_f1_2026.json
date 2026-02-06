@@ -1,0 +1,214 @@
+{
+  "pre_season": [
+    {
+      "tipo": "TESTING",
+      "nome": "FORMULA 1 ARAMCO PRE-SEASON TESTING 1",
+      "local": "Bahrain",
+      "pais": "Bahrain",
+      "data_inicio": "11/02/2026",
+      "data_fim": "13/02/2026"
+    },
+    {
+      "tipo": "TESTING",
+      "nome": "FORMULA 1 ARAMCO PRE-SEASON TESTING 2",
+      "local": "Bahrain",
+      "pais": "Bahrain",
+      "data_inicio": "18/02/2026",
+      "data_fim": "20/02/2026"
+    }
+  ],
+  "corridas": [
+    {
+      "round": 1,
+      "nome": "FORMULA 1 QATAR AIRWAYS AUSTRALIAN GRAND PRIX",
+      "local": "Melbourne",
+      "pais": "Australia",
+      "data_inicio": "06/03/2026",
+      "data_fim": "08/03/2026"
+    },
+    {
+      "round": 2,
+      "nome": "FORMULA 1 HEINEKEN CHINESE GRAND PRIX",
+      "local": "Shanghai",
+      "pais": "China",
+      "data_inicio": "13/03/2026",
+      "data_fim": "15/03/2026"
+    },
+    {
+      "round": 3,
+      "nome": "FORMULA 1 ARAMCO JAPANESE GRAND PRIX",
+      "local": "Suzuka",
+      "pais": "Japan",
+      "data_inicio": "27/03/2026",
+      "data_fim": "29/03/2026"
+    },
+    {
+      "round": 4,
+      "nome": "FORMULA 1 GULF AIR BAHRAIN GRAND PRIX",
+      "local": "Sakhir",
+      "pais": "Bahrain",
+      "data_inicio": "10/04/2026",
+      "data_fim": "12/04/2026"
+    },
+    {
+      "round": 5,
+      "nome": "FORMULA 1 STC SAUDI ARABIAN GRAND PRIX",
+      "local": "Jeddah",
+      "pais": "Saudi Arabia",
+      "data_inicio": "17/04/2026",
+      "data_fim": "19/04/2026"
+    },
+    {
+      "round": 6,
+      "nome": "FORMULA 1 CRYPTO.COM MIAMI GRAND PRIX",
+      "local": "Miami",
+      "pais": "United States",
+      "data_inicio": "01/05/2026",
+      "data_fim": "03/05/2026"
+    },
+    {
+      "round": 7,
+      "nome": "FORMULA 1 LENOVO GRAND PRIX DU CANADA",
+      "local": "Montreal",
+      "pais": "Canada",
+      "data_inicio": "22/05/2026",
+      "data_fim": "24/05/2026"
+    },
+    {
+      "round": 8,
+      "nome": "FORMULA 1 LOUIS VUITTON GRAND PRIX DE MONACO",
+      "local": "Monaco",
+      "pais": "Monaco",
+      "data_inicio": "05/06/2026",
+      "data_fim": "07/06/2026"
+    },
+    {
+      "round": 9,
+      "nome": "FORMULA 1 MSC CRUISES GRAN PREMIO DE BARCELONA-CATALUNYA",
+      "local": "Barcelona",
+      "pais": "Spain",
+      "data_inicio": "12/06/2026",
+      "data_fim": "14/06/2026"
+    },
+    {
+      "round": 10,
+      "nome": "FORMULA 1 LENOVO AUSTRIAN GRAND PRIX",
+      "local": "Spielberg",
+      "pais": "Austria",
+      "data_inicio": "26/06/2026",
+      "data_fim": "28/06/2026"
+    },
+    {
+      "round": 11,
+      "nome": "FORMULA 1 PIRELLI BRITISH GRAND PRIX",
+      "local": "Silverstone",
+      "pais": "Great Britain",
+      "data_inicio": "03/07/2026",
+      "data_fim": "05/07/2026"
+    },
+    {
+      "round": 12,
+      "nome": "FORMULA 1 BELGIAN GRAND PRIX",
+      "local": "Spa-Francorchamps",
+      "pais": "Belgium",
+      "data_inicio": "17/07/2026",
+      "data_fim": "19/07/2026"
+    },
+    {
+      "round": 13,
+      "nome": "FORMULA 1 AWS HUNGARIAN GRAND PRIX",
+      "local": "Budapest",
+      "pais": "Hungary",
+      "data_inicio": "24/07/2026",
+      "data_fim": "26/07/2026"
+    },
+    {
+      "round": 14,
+      "nome": "FORMULA 1 HEINEKEN DUTCH GRAND PRIX",
+      "local": "Zandvoort",
+      "pais": "Netherlands",
+      "data_inicio": "21/08/2026",
+      "data_fim": "23/08/2026"
+    },
+    {
+      "round": 15,
+      "nome": "FORMULA 1 PIRELLI GRAN PREMIO D'ITALIA",
+      "local": "Monza",
+      "pais": "Italy",
+      "data_inicio": "04/09/2026",
+      "data_fim": "06/09/2026"
+    },
+    {
+      "round": 16,
+      "nome": "FORMULA 1 TAG HEUER GRAN PREMIO DE ESPAÑA",
+      "local": "Madrid",
+      "pais": "Spain",
+      "data_inicio": "11/09/2026",
+      "data_fim": "13/09/2026"
+    },
+    {
+      "round": 17,
+      "nome": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX",
+      "local": "Baku",
+      "pais": "Azerbaijan",
+      "data_inicio": "24/09/2026",
+      "data_fim": "26/09/2026"
+    },
+    {
+      "round": 18,
+      "nome": "FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX",
+      "local": "Singapore",
+      "pais": "Singapore",
+      "data_inicio": "09/10/2026",
+      "data_fim": "11/10/2026"
+    },
+    {
+      "round": 19,
+      "nome": "FORMULA 1 MSC CRUISES UNITED STATES GRAND PRIX",
+      "local": "Austin",
+      "pais": "United States",
+      "data_inicio": "23/10/2026",
+      "data_fim": "25/10/2026"
+    },
+    {
+      "round": 20,
+      "nome": "FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO",
+      "local": "Mexico City",
+      "pais": "Mexico",
+      "data_inicio": "30/10/2026",
+      "data_fim": "01/11/2026"
+    },
+    {
+      "round": 21,
+      "nome": "FORMULA 1 MSC CRUISES GRANDE PRÊMIO DE SÃO PAULO",
+      "local": "São Paulo",
+      "pais": "Brazil",
+      "data_inicio": "06/11/2026",
+      "data_fim": "08/11/2026"
+    },
+    {
+      "round": 22,
+      "nome": "FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX",
+      "local": "Las Vegas",
+      "pais": "United States",
+      "data_inicio": "19/11/2026",
+      "data_fim": "21/11/2026"
+    },
+    {
+      "round": 23,
+      "nome": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX",
+      "local": "Lusail",
+      "pais": "Qatar",
+      "data_inicio": "27/11/2026",
+      "data_fim": "29/11/2026"
+    },
+    {
+      "round": 24,
+      "nome": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX",
+      "local": "Abu Dhabi",
+      "pais": "United Arab Emirates",
+      "data_inicio": "04/12/2026",
+      "data_fim": "06/12/2026"
+    }
+  ]
+}
